@@ -1,51 +1,103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Specbook — The R&D notebook for cocktail makers</title>
-<meta name="description" content="Build, version, and share cocktail specs. Every drink is a living spec." />
-<style>
-  body { margin:0; background:#0E0C0A; color:#F3EDE3; font-family:-apple-system,'Helvetica Neue',Arial,sans-serif; line-height:1.6; }
-  .wrap { max-width:640px; margin:0 auto; padding:88px 24px 72px; text-align:center; }
-  .glyph { width:44px; margin:0 auto 14px; display:block; }
-  .wordmark { font-size:12px; letter-spacing:6px; color:#8A7F70; margin-bottom:40px; }
-  h1 { font-family:Georgia,serif; font-size:40px; line-height:1.15; margin:0 0 14px; }
-  .pitch { color:#B5A891; font-size:17px; margin:0 auto 40px; max-width:460px; }
-  .capture { max-width:420px; margin:0 auto; }
-  .fallback { border:1px solid #2A241D; background:#1A1612; border-radius:12px; padding:22px; }
-  .fallback a { color:#E8A33D; text-decoration:none; font-size:15px; }
-  .fallback p { color:#8A7F70; font-size:13px; margin:0 0 10px; }
-  .badge { margin-top:44px; color:#8A7F70; font-size:12px; letter-spacing:1.5px; border:1px dashed #2A241D; border-radius:10px; padding:14px 18px; display:inline-block; }
-  .note { border-top:1px solid #2A241D; margin-top:64px; padding-top:22px; color:#8A7F70; font-size:13px; }
-  .note a { color:#E8A33D; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Specbook — The R&amp;D notebook for cocktail makers</title>
+<meta name="description" content="Write your specs, keep every version, and riff on the community’s best. Credit follows every riff.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..700;1,400..700&amp;display=swap">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
-<div class="wrap">
-  <svg class="glyph" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Specbook">
-    <path d="M272,300 H752 C752,425 650,520 512,520 C374,520 272,425 272,300 Z" fill="#E8A33D"/>
-    <rect x="497" y="512" width="30" height="184" fill="#E8A33D"/>
-    <rect x="382" y="696" width="260" height="24" rx="12" fill="#E8A33D"/>
-  </svg>
-  <div class="wordmark">SPECBOOK</div>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html" aria-label="Specbook home"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="5" y="2" width="21.5" height="26" rx="2.6" fill="#2B2320"/><path d="M8.7 2V28" stroke="#5A4A41" stroke-width="0.9"/><path d="M10.6 11.2H20.4C20.4 13.9 18.2 15.1 15.5 15.1C12.8 15.1 10.6 13.9 10.6 11.2Z" stroke="#C9A44A" stroke-width="1.25" stroke-linejoin="round"/><path d="M15.5 15.1V21.4M13 21.5H18" stroke="#C9A44A" stroke-width="1.25" stroke-linecap="round"/><path d="M22.1 2V30.8L23.35 29.3L24.6 30.8V2Z" fill="#A8842C"/></svg><span>Specbook</span></a>
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="index.html#features">Features</a>
+      <a href="index.html#pro">Pro</a>
+    </nav>
+  </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container">
+    <div class="hero-copy">
+      <p class="eyebrow">Specbook</p>
+      <h1 id="hero-title">The R&amp;D <em class="gilt">notebook</em> for cocktail makers.</h1>
+      <p class="lede">Write your specs, keep every version, and riff on the community’s best. Credit follows every riff.</p>
+      <div><p class="store-badge" aria-label="Coming to the App Store"><small>Coming to the</small><strong>App Store</strong></p></div>
+    </div>
+    <div class="hero-mark"><div class="plate"><svg width="240" height="240" viewBox="0 0 32 32" fill="none" role="img" aria-label="Specbook mark: a notebook stamped with a coupe glass, with a gilt ribbon bookmark"><rect x="5" y="2" width="21.5" height="26" rx="2.6" fill="#2B2320"/><path d="M8.7 2V28" stroke="#5A4A41" stroke-width="0.9"/><path d="M10.6 11.2H20.4C20.4 13.9 18.2 15.1 15.5 15.1C12.8 15.1 10.6 13.9 10.6 11.2Z" stroke="#C9A44A" stroke-width="1.25" stroke-linejoin="round"/><path d="M15.5 15.1V21.4M13 21.5H18" stroke="#C9A44A" stroke-width="1.25" stroke-linecap="round"/><path d="M22.1 2V30.8L23.35 29.3L24.6 30.8V2Z" fill="#A8842C"/></svg></div></div>
+  </div>
+</section>
 
-  <h1>The R&amp;D notebook for cocktail makers</h1>
-  <p class="pitch">Build specs, log every iteration, and fork the community's best — credit flows back automatically.</p>
-
-  <div class="capture">
-    <!-- BEEHIIV EMBED: replace this .fallback block with the Beehiiv embed code (gate G6a addendum). -->
-    <div class="fallback">
-      <p>The waitlist opens shortly. Until then:</p>
-      <a href="mailto:support@specsbook.com?subject=Specbook%20waitlist">Ask to be kept in the loop →</a>
+<section class="band" id="features" aria-labelledby="features-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Features</p>
+      <h2 id="features-title">Inside the <em class="gilt">notebook</em></h2>
+      <p class="lede">Everything a napkin can’t do.</p>
+    </div>
+    <div class="features">
+      <article class="feature"><h3><span class="num" aria-hidden="true">i.</span>Every version kept</h3>
+        <p>Edits add a new version and never overwrite, so you can see how a drink got good.</p></article>
+      <article class="feature"><h3><span class="num" aria-hidden="true">ii.</span>Riffs with credit</h3>
+        <p>Copy any published spec, and the lineage shows where it came from.</p></article>
+      <article class="feature"><h3><span class="num" aria-hidden="true">iii.</span>Tools for the bar</h3>
+        <p>Batch scaling, cost per pour and a printable recipe book with Specbook Pro.</p></article>
+      <article class="feature"><h3><span class="num" aria-hidden="true">iv.</span>Build with AI</h3>
+        <p>Talk a drink through and get a draft spec to edit.</p></article>
     </div>
   </div>
+</section>
 
-  <div class="badge">APP STORE BADGE — LANDS AT LAUNCH</div>
-
-  <div class="note">
-    <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="guidelines.html">Community Guidelines</a> · <a href="mailto:support@specsbook.com">support@specsbook.com</a>
+<section class="band" id="pro" aria-labelledby="pro-title">
+  <div class="container">
+    <div class="section-head">
+      <p class="eyebrow">Upgrade</p>
+      <h2 id="pro-title">Specbook <em class="gilt">Pro</em></h2>
+      <p class="lede">Batch scaling, cost per pour and a printable recipe book. Pick how you pay.</p>
+    </div>
+    <div class="plans">
+      <article class="plan"><h3>Monthly</h3><p class="billing">Billed every month</p>
+        <p class="detail">Cancel anytime from your App Store subscriptions.</p></article>
+      <article class="plan"><h3>Yearly</h3><p class="billing">Billed once a year</p>
+        <p class="detail">One renewal a year for the whole Pro toolkit.</p></article>
+      <!-- Holiday Lifetime: remove this card after 31 January 2027. -->
+      <article class="plan featured"><p class="tag">Until January 31</p><h3>Holiday Lifetime</h3>
+        <p class="billing">One-time purchase</p>
+        <p class="detail">Pay once, keep Pro for good. A holiday offer, available until January 31.</p></article>
+    </div>
+    <p class="plans-note">Purchased in the app through the App Store.</p>
   </div>
-</div>
+</section>
+
+<section class="band cta" aria-labelledby="cta-title">
+  <div class="container">
+    <h2 id="cta-title">Keep your specs somewhere better than a <em class="gilt">napkin</em>.</h2>
+    <p class="store-badge" aria-label="Coming to the App Store"><small>Coming to the</small><strong>App Store</strong></p>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a class="brand" href="index.html" aria-label="Specbook home"><svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect x="5" y="2" width="21.5" height="26" rx="2.6" fill="#2B2320"/><path d="M8.7 2V28" stroke="#5A4A41" stroke-width="0.9"/><path d="M10.6 11.2H20.4C20.4 13.9 18.2 15.1 15.5 15.1C12.8 15.1 10.6 13.9 10.6 11.2Z" stroke="#C9A44A" stroke-width="1.25" stroke-linejoin="round"/><path d="M15.5 15.1V21.4M13 21.5H18" stroke="#C9A44A" stroke-width="1.25" stroke-linecap="round"/><path d="M22.1 2V30.8L23.35 29.3L24.6 30.8V2Z" fill="#A8842C"/></svg><span>Specbook</span></a>
+        <p>The R&amp;D notebook for cocktail makers.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Legal and support">
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="guidelines.html">Community Guidelines</a>
+        <a href="mailto:support@specsbook.com">support@specsbook.com</a>
+      </nav>
+    </div>
+    <p class="fineprint">© 2026 Specbook. Apple and App Store are trademarks of Apple Inc.</p>
+  </div>
+</footer>
 </body>
 </html>
