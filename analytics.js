@@ -1,8 +1,8 @@
 // Google Analytics 4 for specsbook.com.
-// Off until GA_ID holds the real measurement ID from Google Analytics
-// (Admin > Data streams > Web > Measurement ID, looks like G-ABC123XYZ9).
+// GA_ID is the Specbook web data stream's measurement ID
+// (Admin > Data streams > Web > Measurement ID).
 (function () {
-  var GA_ID = 'G-XXXXXXXXXX';
+  var GA_ID = 'G-4N3GT8T0BZ';
   if (!/^G-[A-Z0-9]{6,12}$/.test(GA_ID) || GA_ID.indexOf('XXXX') !== -1) return;
 
   window.dataLayer = window.dataLayer || [];
