@@ -41,7 +41,7 @@ em.gilt { font-style: italic; color: var(--gilt); }
 .footer-brand p, .fineprint { margin: 0; color: var(--muted); }
 .footer-brand p { font-size: 15px; }
 .footer-nav { display: flex; flex-wrap: wrap; column-gap: 28px; }
-.footer-nav a { min-height: 44px; display: flex; align-items: center; font-size: 15px; }
+.footer-nav a { min-height: 44px; min-width: 44px; display: flex; align-items: center; font-size: 15px; }
 .fineprint { font-size: 13px; line-height: 1.6; }
 
 /* Shared type */
@@ -113,7 +113,7 @@ em.gilt { font-style: italic; color: var(--gilt); }
 .toc { padding: 24px 28px; border: 1px solid var(--rule); border-radius: 14px; background: rgba(255, 255, 255, 0.35); }
 .toc > p { margin: 0 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; }
 .toc ol { margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.4; }
-.toc a { display: inline-flex; min-height: 36px; align-items: center; }
+.toc a { display: inline-flex; min-height: 44px; min-width: 44px; align-items: center; }
 .doc-sections { display: flex; flex-direction: column; gap: 44px; }
 .doc-sections section { display: flex; flex-direction: column; gap: 14px; scroll-margin-top: 24px; }
 .doc-sections h2 { margin: 0; font-family: var(--serif); font-weight: 500; font-size: clamp(26px, 3vw, 32px); line-height: 1.2; }
